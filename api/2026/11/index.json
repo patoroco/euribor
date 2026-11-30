@@ -182,10 +182,31 @@
     }
   },
   "27": {
-    "value": null,
+    "value": "3.341",
     "_meta": {
       "full_date": "2026-11-27",
-      "last_modified": "2026-11-27T18:31:02"
+      "last_modified": "2026-11-30T21:43:02"
+    }
+  },
+  "28": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-11-28",
+      "last_modified": "2026-11-30T21:43:02"
+    }
+  },
+  "29": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-11-29",
+      "last_modified": "2026-11-30T21:43:02"
+    }
+  },
+  "30": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-11-30",
+      "last_modified": "2026-11-30T21:43:02"
     }
   }
 }
