@@ -56,10 +56,24 @@
     }
   },
   "09": {
-    "value": null,
+    "value": "3.296",
     "_meta": {
       "full_date": "2026-12-09",
-      "last_modified": "2026-12-09T23:43:56"
+      "last_modified": "2026-12-11T02:05:19"
+    }
+  },
+  "10": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-10",
+      "last_modified": "2026-12-11T02:05:19"
+    }
+  },
+  "11": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-11",
+      "last_modified": "2026-12-11T02:05:19"
     }
   }
 }
