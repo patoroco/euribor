@@ -63,10 +63,10 @@
     }
   },
   "10": {
-    "value": null,
+    "value": "3.281",
     "_meta": {
       "full_date": "2026-12-10",
-      "last_modified": "2026-12-11T02:05:19"
+      "last_modified": "2026-12-12T01:57:18"
     }
   },
   "11": {
@@ -74,6 +74,13 @@
     "_meta": {
       "full_date": "2026-12-11",
       "last_modified": "2026-12-11T02:05:19"
+    }
+  },
+  "12": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-12",
+      "last_modified": "2026-12-12T01:57:18"
     }
   }
 }
