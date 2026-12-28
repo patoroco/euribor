@@ -173,5 +173,26 @@
       "full_date": "2026-12-25",
       "last_modified": "2026-12-25T16:02:13"
     }
+  },
+  "26": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-26",
+      "last_modified": "2026-12-28T19:30:42"
+    }
+  },
+  "27": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-27",
+      "last_modified": "2026-12-28T19:30:42"
+    }
+  },
+  "28": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-28",
+      "last_modified": "2026-12-28T19:30:42"
+    }
   }
 }
