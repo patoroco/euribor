@@ -203,10 +203,17 @@
     }
   },
   "30": {
-    "value": null,
+    "value": "3.366",
     "_meta": {
       "full_date": "2026-12-30",
-      "last_modified": "2026-12-30T16:39:25"
+      "last_modified": "2026-12-31T16:50:04"
+    }
+  },
+  "31": {
+    "value": null,
+    "_meta": {
+      "full_date": "2026-12-31",
+      "last_modified": "2026-12-31T16:50:04"
     }
   }
 }
